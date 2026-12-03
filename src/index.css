@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Apple-style speech bubble tails */
+.bubble-sent {
+  position: relative;
+}
+.bubble-sent::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: -6px;
+  width: 14px;
+  height: 16px;
+  background-color: inherit;
+  border-bottom-left-radius: 14px 12px;
+  clip-path: polygon(0 0, 42% 0, 100% 100%, 0 100%);
+}
+
+.bubble-received {
+  position: relative;
+}
+.bubble-received::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 14px;
+  height: 16px;
+  background-color: inherit;
+  border-bottom-right-radius: 14px 12px;
+  clip-path: polygon(58% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Subtle custom scrollbar */
+.apple-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.apple-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.apple-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 120, 128, 0.25);
+  border-radius: 9999px;
+}

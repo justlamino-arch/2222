@@ -1,0 +1,6 @@
+{
+  "name": "Telefon & Mesaje",
+  "description": "Aplicație de telefon și mesagerie în stil Apple cu recepție mesaje în timp real și izolare pentru numerele neconectate 7000 și 7001.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
